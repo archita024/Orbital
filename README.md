@@ -1,16 +1,45 @@
-# React + Vite
+# 🪐 ORBITAL — Beyond Earth. Beyond Ordinary.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ORBITAL is a fictional, Indian-inspired space exploration and product showcase website. It brings the wonders of the universe closer through imaginative space technology, scientific instruments, and educational collectibles.
 
-Currently, two official plugins are available:
+## ✨ Features
+- Futuristic, glassmorphic UI with a cosmic theme.
+- Interactive product catalogue with search and category filters.
+- Unique fictional products like SKY ORB, CHANDRA Rover, and COSMOS Encyclopedia.
+- Product detail views.
+- About and Contact pages.
+- Portfolio links for all three team members.
+- Responsive design for desktop and mobile.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- React.js
+- Vite
+- JavaScript
+- HTML5 & CSS3
+- Lucide Icons
 
-## React Compiler
+## 🚀 Run Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
 
-## Expanding the Oxlint configuration
+```bash
+git clone YOUR_REPOSITORY_URL
+cd orbital
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🌌 Project Vision
+
+Inspired by the spirit of space exploration and innovation, ORBITAL imagines a future where curiosity knows no boundaries.
+
